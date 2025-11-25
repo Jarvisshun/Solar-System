@@ -1,0 +1,7 @@
+{
+  "name": "J.A.R.V.I.S. Holographic Workbench",
+  "description": "An immersive, Iron Man inspired holographic engineering interface featuring 3D scanning, interactive blueprint manipulation, and fabrication simulation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
